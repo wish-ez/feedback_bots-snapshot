@@ -1,0 +1,94 @@
+logging:
+  level: "INFO"
+  file: "bots.log"
+
+bots:
+  - name: "ExampleBot"
+    token: "REPLACE_WITH_BOT_TOKEN"
+    admins:
+      - 123456789
+    start_message_user: "Hello! Write your message and it will be sent to the channel editors."
+    start_message_admin: "Hello, admin! You'll receive user messages here."
+    phrases:
+      # Admin messages
+      admin_reply_instruction: "To reply to a user, use the 'Reply' function on their message."
+      admin_dialogue_not_found: "Could not find the original user for this message. It may have already been answered."
+      admin_reply_sent_successfully: "✅ Reply has been sent successfully."
+      admin_reply_sending_failed: "❗️ Failed to send the reply. The user may have blocked the bot."
+      admin_forward_notification: "New message from user ID: {user_id}"
+      # User messages
+      user_reply_prefix: "New response to your message:\n\n"
+      user_message_sent: "Your message has been received, thank you!"
+      user_message_failed: "Unfortunately, your message could not be delivered. Please try again later."
+
+  - name: "ExampleBotRu"
+    token: "REPLACE_WITH_BOT_TOKEN"
+    admins:
+      - 123456789
+    start_message_user: "Здравствуйте! Напишите ваше сообщение и оно будет отправлено в редакцию канала."
+    start_message_admin: "Здравствуйте, администратор! Ожидайте сообщений от пользователей."
+    phrases:
+      # Сообщения для админов
+      admin_reply_instruction: "Чтобы ответить пользователю, используйте функцию 'Ответить' (Reply) на его сообщении."
+      admin_dialogue_not_found: "Не удалось найти исходного пользователя для этого сообщения. Возможно, на него уже был дан ответ."
+      admin_reply_sent_successfully: "✅ Ваш ответ успешно отправлен пользователю."
+      admin_reply_sending_failed: "❗️ Не удалось отправить ответ. Возможно, пользователь заблокировал бота."
+      admin_forward_notification: "Новое сообщение от пользователя ID: {user_id}"
+      # Сообщения для пользователей
+      user_reply_prefix: "Новый ответ на ваше сообщение:\n\n"
+      user_message_sent: "Ваше сообщение получено, благодарим!"
+      user_message_failed: "К сожалению, не удалось доставить ваше сообщение. Попробуйте позже."
+
+  - name: "ExampleBotFr"
+    token: "REPLACE_WITH_BOT_TOKEN"
+    admins:
+      - 123456789
+    start_message_user: "Bonjour ! Écrivez votre message et il sera transmis à la rédaction du canal."
+    start_message_admin: "Bonjour, admin ! Vous recevrez les messages des utilisateurs ici."
+    phrases:
+      # Messages pour les admins
+      admin_reply_instruction: "Pour répondre à un utilisateur, utilisez la fonction « Répondre » sur son message."
+      admin_dialogue_not_found: "Impossible de trouver l'utilisateur d'origine de ce message. Il a peut-être déjà reçu une réponse."
+      admin_reply_sent_successfully: "✅ La réponse a bien été envoyée."
+      admin_reply_sending_failed: "❗️ Impossible d'envoyer la réponse. L'utilisateur a peut-être bloqué le bot."
+      admin_forward_notification: "Nouveau message de l'utilisateur ID : {user_id}"
+      # Messages pour les utilisateurs
+      user_reply_prefix: "Nouvelle réponse à votre message :\n\n"
+      user_message_sent: "Votre message a bien été reçu, merci !"
+      user_message_failed: "Malheureusement, votre message n'a pas pu être livré. Veuillez réessayer plus tard."
+
+  - name: "ExampleBotDe"
+    token: "REPLACE_WITH_BOT_TOKEN"
+    admins:
+      - 123456789
+    start_message_user: "Hallo! Schreiben Sie Ihre Nachricht, sie wird an die Redaktion des Kanals gesendet."
+    start_message_admin: "Hallo, Admin! Sie erhalten hier Nachrichten von Nutzern."
+    phrases:
+      # Nachrichten für Admins
+      admin_reply_instruction: "Um einem Nutzer zu antworten, verwenden Sie die Funktion „Antworten“ bei seiner Nachricht."
+      admin_dialogue_not_found: "Der ursprüngliche Nutzer dieser Nachricht konnte nicht gefunden werden. Möglicherweise wurde sie bereits beantwortet."
+      admin_reply_sent_successfully: "✅ Antwort wurde erfolgreich gesendet."
+      admin_reply_sending_failed: "❗️ Antwort konnte nicht gesendet werden. Der Nutzer hat den Bot möglicherweise blockiert."
+      admin_forward_notification: "Neue Nachricht von Nutzer-ID: {user_id}"
+      # Nachrichten für Nutzer
+      user_reply_prefix: "Neue Antwort auf Ihre Nachricht:\n\n"
+      user_message_sent: "Ihre Nachricht wurde empfangen, vielen Dank!"
+      user_message_failed: "Leider konnte Ihre Nachricht nicht zugestellt werden. Bitte versuchen Sie es später erneut."
+
+  - name: "ExampleBotCn"
+    token: "REPLACE_WITH_BOT_TOKEN"
+    admins:
+      - 123456789
+    start_message_user: "您好！请输入您的消息，它将被发送给频道编辑。"
+    start_message_admin: "您好，管理员！您将在这里收到用户消息。"
+    phrases:
+      # 管理员消息
+      admin_reply_instruction: "要回复用户，请在其消息上使用“回复”功能。"
+      admin_dialogue_not_found: "找不到此消息的原始用户。可能已经回复过了。"
+      admin_reply_sent_successfully: "✅ 回复已成功发送。"
+      admin_reply_sending_failed: "❗️ 无法发送回复。用户可能已屏蔽该机器人。"
+      admin_forward_notification: "来自用户 ID 的新消息：{user_id}"
+      # 用户消息
+      user_reply_prefix: "您的消息有新回复：\n\n"
+      user_message_sent: "已收到您的消息，谢谢！"
+      user_message_failed: "很遗憾，您的消息无法送达。请稍后再试。"
